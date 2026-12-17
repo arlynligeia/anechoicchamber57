@@ -379,6 +379,41 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 /* ======================================
+   SCRIPT: NOTIFICACIÓN FILM PALETTE - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('filmpalette-button-close');
+    const notification    = document.getElementById('filmpalette-notification');
+    const notificationBtn = document.getElementById('filmpalette-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICACIÓN FILM PALETTE - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('filmpalette-button-close-mobile');
+    const notificationMobile    = document.getElementById('filmpalette-notification-mobile');
+    const notificationBtnMobile = document.getElementById('filmpalette-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
+
+
+
+/* ======================================
    SCRIPT: NOTIFICACIÓN DISTRIBUTION - PC
 ====================================== */
 document.addEventListener('DOMContentLoaded', function () {
@@ -460,6 +495,41 @@ document.addEventListener('DOMContentLoaded', function () {
     const closeBtnMobile        = document.getElementById('collection-button-close-mobile');
     const notificationMobile    = document.getElementById('collection-notification-mobile');
     const notificationBtnMobile = document.getElementById('collection-button-stay-mobile');
+    if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
+        closeBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.add('show');
+        });
+        notificationBtnMobile.addEventListener('click', () => {
+            notificationMobile.classList.remove('show');
+        });
+    }
+});
+
+
+
+/* ======================================
+   SCRIPT: NOTIFICACIÓN FASHION PALETTE - PC
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtn        = document.getElementById('fashionpalette-button-close');
+    const notification    = document.getElementById('fashionpalette-notification');
+    const notificationBtn = document.getElementById('fashionpalette-button-stay');
+    if (closeBtn && notification && notificationBtn) {
+        closeBtn.addEventListener('click', () => {
+            notification.classList.add('show');
+        });
+        notificationBtn.addEventListener('click', () => {
+            notification.classList.remove('show');
+        });
+    }
+});
+/* ======================================
+   SCRIPT: NOTIFICACIÓN FASHION PALETTE - MOBILE
+====================================== */
+document.addEventListener('DOMContentLoaded', function () {
+    const closeBtnMobile        = document.getElementById('fashionpalette-button-close-mobile');
+    const notificationMobile    = document.getElementById('fashionpalette-notification-mobile');
+    const notificationBtnMobile = document.getElementById('fashionpalette-button-stay-mobile');
     if (closeBtnMobile && notificationMobile && notificationBtnMobile) {
         closeBtnMobile.addEventListener('click', () => {
             notificationMobile.classList.add('show');
