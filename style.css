@@ -477,7 +477,7 @@ body.is-section .menu-logo {
         border-right: 2px solid #2563eb;
         border-bottom: 2px solid #2563eb;
         border-radius: 0px;
-        margin: 0px;
+        margin: 0px auto;
         padding: 0px;
         transition: border-color 0.15s ease;
     }
@@ -497,7 +497,7 @@ body.is-section .menu-logo {
         border-right: 2px solid #3b82f6;
         border-bottom: 2px solid #3b82f6;
         border-radius: 0px;
-        margin: 0px auto;
+        margin: 0px;
         padding: 10px 10px;
         transition: border-color 0.15s ease;
     }
